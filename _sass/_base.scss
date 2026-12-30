@@ -204,6 +204,14 @@ ul.task-list input[type="checkbox"] {
       display: inline-block;
       margin: 0;
     }
+
+    .profile-links {
+      font-family: sans-serif;
+
+      a {
+        white-space: nowrap;
+      }
+    }
   }
 }
 
