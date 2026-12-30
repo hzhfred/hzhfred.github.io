@@ -1,2 +1,6 @@
 linkedin.com
 reddit.com
+
+# These endpoints reject automated link checks (403). Keep exceptions narrow.
+^https://scholar\.google\.com/citations\?user=zF4jzsEAAAAJ&hl=en$
+^https://stackoverflow\.com/questions/34987908/embed-a-code-block-in-a-list-item-with-proper-indentation-in-kramdown/38090598#38090598$

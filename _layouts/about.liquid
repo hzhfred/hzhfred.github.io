@@ -7,6 +7,9 @@ layout: default
       {% if site.title == 'blank' %}
         <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
         {{ site.last_name }}
+        {%- if site.name_seal -%}
+          <img class="name-seal" src="{{ site.name_seal | prepend: '/assets/img/' | relative_url }}" alt="Chinese name seal" width="40" height="40">
+        {% endif %}
       {% else %}
         {{ site.title }}
       {% endif %}

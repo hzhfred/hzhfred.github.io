@@ -27,6 +27,8 @@ I'm interested in _AI for social good_. **I currently study how AI systems can b
 
 My work sits between HCI, NLP, and Law, combining qualitative and quantitative studies of human behavior with the development and evaluation of novel AI systems.
 
+Before joining UIUC, I earned a Bachelor’s degree in Computer Engineering and a Bachelor’s degree in Neurobiology from [University of California San Diego](https://www.ucsd.edu/). I was fortunate to work with Professors [Stephen MacNeil](https://stevemacn.github.io/) and [Steven Dow](https://spdow.ucsd.edu/about/) on Transparent and Controllable AI memory management, Design Thinking, and Education.
+
 <!-- - **Preventive justice:** I build AI systems that help people understand their legal rights, obligations, and risks to prevent problems from arsing. My past work has focused on scaffolding the contracting process to help parties anticipate and avoid disputes.
 
 - **Curative justice:** I investigate how people use AI systems for legal help, design AI systems that responsibly offers legal help, and evaluate the effectiveness of AI systems in offering legal help.  -->
@@ -35,13 +37,7 @@ My work sits between HCI, NLP, and Law, combining qualitative and quantitative s
 Toward preventive justice, I develop AI systems that help people understand contracts, anticipate potential disputes, and make informed decisions. Toward curative justice, I investigate how people use AI for legal aid and design and evaluate AI systems that responsibly support their legal needs.
 
 
-My works often involves qualitative
-
-
-
 through both preventive (i.e., prevent people from getting into legal problems) and curative justice approaches (i.e., help people navigate existing legal problems). I pursue this goal by (1) investigating how people use AI systems for access to justice, (2) creating novel interactions that augment people's ability to gain access to justice, and (3) evaluating AI systems' ability to broaden access to justice.  -->
-
-Before joining UIUC, I earned a Bachelor’s degree in Computer Engineering and a Bachelor’s degree in Neurobiology from [University of California San Diego](https://www.ucsd.edu/). I was fortunate to work with Professors [Stephen MacNeil](https://stevemacn.github.io/) and [Steven Dow](https://spdow.ucsd.edu/about/) on Transparent and Controllable AI memory management, Design Thinking, and Education.
 
 <!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
 

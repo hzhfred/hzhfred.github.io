@@ -577,6 +577,13 @@ footer.sticky-bottom {
   }
 }
 
+.name-seal {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  margin-left: 0.3em;
+}
+
 .post-title {
   mjx-container[jax="CHTML"][display="true"] {
     display: unset;
