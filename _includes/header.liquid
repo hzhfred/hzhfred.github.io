@@ -16,9 +16,9 @@
             {% if site.last_name %}
               {{- site.last_name -}}
             {% endif %}
-          {% else %}
+          {%- else -%}
             {{- site.title -}}
-          {% endif %}
+          {%- endif -%}
           {%- if site.name_seal -%}
             <img class="name-seal" src="{{ site.name_seal | prepend: '/assets/img/' | relative_url }}" alt="Chinese name seal" width="24" height="24">
           {% endif %}
